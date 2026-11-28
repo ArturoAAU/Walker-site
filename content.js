@@ -168,7 +168,7 @@ window.SITE = {
      Replace "image" with your own photos (put them in assets/elena/).
      While "image" is empty, a drawn portrait is shown.                    */
   elena: {
-    title: "Meet Elena. She’s 84, and she’s walking to church again.",
+    title: "Meet Elena. She’s 84, and she’s walking to the market again.",
     persona:
       "Elena is the character our design story follows. The quotes are illustrative.",
     beforeLabel: "Before",
@@ -176,7 +176,7 @@ window.SITE = {
     before: [
       "An unstable cane on uneven curbs, and sore knees",
       "Fear of falling, and of not being heard",
-      "Skips church and the shops, and grows less active"
+      "Skips markets and walks, and grows less active"
     ],
     after: [
       "Curb-climbing and gentle vibration warnings",
@@ -186,9 +186,9 @@ window.SITE = {
     quotes: [
       {
         text: "The curb used to stop me. Now I just keep walking.",
-        who: "Elena, on her walk to church",
+        who: "Elena, on her walk to the market",
         image: "",
-        imageAlt: "Elena smiling outside a church"
+        imageAlt: "Elena smiling outside the church"
       },
       {
         text: "When the left handle buzzes, I know to slow down. It feels like someone is looking out for me.",
