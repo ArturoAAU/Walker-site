@@ -44,7 +44,7 @@ window.SITE = {
      jury can test it on the page. While the link is empty, the buttons jump
      to a preview mockup on this page.                                      */
   app: {
-    url: "",                  // e.g. "https://your-app.vercel.app"
+    url: "https://adaptive-smart-rollator.vercel.app",                  // e.g. "https://your-app.vercel.app"
     embed: true,              // true = show the app inside the phone frame. false = only show a button
     buttonLabel: "Open the app",
     title: "Try the companion app",
