@@ -215,7 +215,7 @@ window.SITE = {
   elena: {
     title: "Meet Elena. She’s 84, and she’s walking to church again.",
     persona:
-      "Elena is the person we interviewed for our design.",
+      "For privacy reasons we decided to avoid using photgraphs of our interviewee and changed the name reaal name to Elena.",
     beforeLabel: "Before",
     afterLabel: "After",
     before: [
