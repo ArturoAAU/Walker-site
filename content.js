@@ -17,7 +17,7 @@ window.SITE = {
   meta: {
     title: "Adaptive Smart Rollator",
     description:
-      "An affordable smart walker that climbs curbs, spots hazards before you step and alerts your family if you fall. No cameras, no required subscription."
+      "An affordable smart walker that assits on steps, spots hazards before you close on them and alerts your family if you fall. No cameras, no required subscription."
   },
 
   /* ---------- Name and the two taglines ---------- */
