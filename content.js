@@ -215,7 +215,7 @@ window.SITE = {
   elena: {
     title: "Meet Elena. She’s 84, and she’s walking to church again.",
     persona:
-      "For privacy reasons we decided to avoid using photgraphs of our interviewee and changed the name reaal name to Elena.",
+      "For privacy reasons we decided to avoid using photographs of our interviewee and changed the real name to Elena.",
     beforeLabel: "Before",
     afterLabel: "After",
     before: [
@@ -230,7 +230,7 @@ window.SITE = {
     ],
     quotes: [
       {
-        text: "The curb used to stop me. Now I just keep walking.",
+        text: "The sidewalks and uneven paths used to stop me. Now I just keep walking.",
         who: "Elena, on her walk to church",
         image: "",
         imageAlt: "Elena smiling outside a church"
@@ -242,7 +242,7 @@ window.SITE = {
         imageAlt: "Elena holding the walker handles"
       },
       {
-        text: "My daughter doesn’t track me. She only hears from the walker if something goes wrong. That is how it should be.",
+        text: "My daughter doesn’t track me. She only hears from the walker if something goes wrong.",
         who: "Elena, on privacy",
         image: "",
         imageAlt: "Elena talking to her family on the phone"
